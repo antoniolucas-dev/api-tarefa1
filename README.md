@@ -82,3 +82,4 @@ Vocês podem criar um `index.html` inicial e adicionar estilos em `styles.css` p
 -   Tratem os erros de forma adequada, retornando status HTTP apropriados e mensagens claras.
 
 Boa sorte com a atividade!
+"# api-tarefa1" 
